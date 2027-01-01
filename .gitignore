@@ -1,0 +1,30 @@
+# Material pesado de los vídeos: no se sube a GitHub
+videos/*/previz/
+videos/*/animatic/
+videos/*/referencias/
+videos/*/planos/
+videos/*/voz/lineas/
+videos/*/audio/efectos/
+videos/*/audio/musica/
+videos/*/subtitulos/
+videos/*/montaje/
+videos/*/entrega/
+videos/*/sobrantes/
+archivo/
+
+# Biblioteca pesada (se guarda en el disco local)
+biblioteca/plantillas_blender/*.blend
+biblioteca/musica/*
+!biblioteca/musica/.gitkeep
+biblioteca/efectos/*
+!biblioteca/efectos/.gitkeep
+biblioteca/voces/*/*.mp3
+biblioteca/voces/*/*.wav
+biblioteca/personajes/*/*.png
+biblioteca/personajes/*/*.jpg
+
+# Restos de herramientas
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
