@@ -64,7 +64,7 @@ Todos pueden escribir en: `estado.json`, `buzon/` y `registro/` del vídeo activ
 | `videos/<VID>/identidad/brief_musica.md` | Guion | Al cerrar la fase 0 del vídeo |
 | `videos/<VID>/guion/planos.json` | Guion | Al aprobar la puerta B |
 | `videos/<VID>/guion/sonido_guion.md` | Guion | Al aprobar la puerta B |
-| `videos/<VID>/voz/duraciones.json` | Audio | Al acabar la fase 2 |
+| `videos/<VID>/voz/duraciones.json` | Audio | Al cerrar la fase 2 |
 
 Un archivo congelado solo cambia con una orden escrita del usuario. Cada cambio se anota en `guion/cambios.md` del vídeo, con fecha, motivo y qué hay que rehacer.
 
