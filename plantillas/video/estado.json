@@ -1,0 +1,9 @@
+{
+  "fase": "0_identidad",
+  "turno": "guion",
+  "desde": "2027-01-01",
+  "congelado": [],
+  "siguiente": "usuario",
+  "gpu": false,
+  "nota": "Vídeo nuevo. Fase 0: identidad y después historia."
+}
